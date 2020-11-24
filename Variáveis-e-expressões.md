@@ -34,6 +34,9 @@ E acessados da mesma maneira que em C:
 Alguns tipos de variáveis necessitam de inicializadores. Inicializadores equivalem aos construtores em C++:
 
      pino led = (13,OUTPUT,desligado)
+     pino semaforo = [ (13,OUTPUT,DESLIGADO),
+                       (12,OUTPUT,LIGADO),
+                       (11,OUTPUT,DESLIGADO) ]
 
 Equivale a inicializar uma variável do tipo "pino" passando os parâmetros entre parênteses para o construtor de "pino". Um inicializador sempre tem pelo menos um parâmetro, então:
 
