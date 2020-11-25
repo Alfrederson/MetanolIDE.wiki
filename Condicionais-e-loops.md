@@ -6,7 +6,7 @@ Seguem uma das três formas:
          corpo()
       fim
 
-      se condicao? // também é válido usar no lugar de :
+      se condicao? // também é válido usar ? no lugar de :
          corpo()
       senao:
          corpo_senao()
