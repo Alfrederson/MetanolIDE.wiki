@@ -25,6 +25,7 @@ Seguem uma das três formas:
 ### Loop "contar"
 
 Este é semelhante ao loop "for" em C, mas cada termo aceita apenas uma instrução:
+
      Serial.begin(115200)
      delay(1000)
      Serial.println("Vou contar de 0 até 10 exclusivamente")
